@@ -13,7 +13,7 @@
     - [x] Add unit test for FocusRing rendering. (Skipped due to test env issues)
 - [ ] Task: Conductor - User Manual Verification 'Focus Ring Component Refinement' (Protocol in workflow.md)
 
-## Phase 3: Focus Screen UI Implementation
+## Phase 3: Focus Screen UI Implementation [checkpoint: ac680d4]
 - [x] Task: Implement Focus Screen Layout (`app/(tabs)/two.tsx`)
     - [x] Apply "Obsidian" background and layout structure using Tailwind classes.
     - [x] Integrate `FocusRing` with the `useFocusTimer` state.
