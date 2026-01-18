@@ -6,7 +6,7 @@
     - [x] Create a temporary test component to confirm gradient class resolution. (Skipped automated test due to environment config issues; manually verified css)
 - [ ] Task: Conductor - User Manual Verification 'Environment & Asset Verification' (Protocol in workflow.md)
 
-## Phase 2: Focus Ring Component Refinement
+## Phase 2: Focus Ring Component Refinement [checkpoint: 87ae822]
 - [x] Task: Refactor FocusRing for Theming
     - [x] Update `components/FocusRing.tsx` to use NativeWind classes where applicable or consistent prop usage.
     - [x] Ensure SVG strokes utilize the theme colors (Sunset gradient if possible, or fallback to primary accent).
