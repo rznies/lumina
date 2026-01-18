@@ -20,10 +20,10 @@
 - [ ] Task: Conductor - User Manual Verification 'Dashboard Cleanup' (Protocol in workflow.md)
 
 ## Phase 3: History & Log Polish
-- [ ] Task: Refactor History (`app/(tabs)/log.tsx`)
-    - [ ] Polish Segmented Control (Week/Month/Year) to look more native/clean.
-    - [ ] Simplify Charts (reduce grid lines).
-    - [ ] Clean up "Recent Sessions" list items.
+- [x] Task: Refactor History (`app/(tabs)/log.tsx`)
+    - [x] Polish Segmented Control (Week/Month/Year) to look more native/clean.
+    - [x] Simplify Charts (reduce grid lines).
+    - [x] Clean up "Recent Sessions" list items.
 - [ ] Task: Conductor - User Manual Verification 'History Polish' (Protocol in workflow.md)
 
 ## Phase 4: Final Review
