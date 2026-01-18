@@ -1,6 +1,6 @@
 # Implementation Plan - Global UI Polish & De-clutter
 
-## Phase 1: Design System & Onboarding Refactor
+## Phase 1: Design System & Onboarding Refactor [checkpoint: d888193]
 - [x] Task: Design System Refinement
     - [x] Update `app/global.css` to refine colors (softer glass borders).
     - [x] Create/Update shared wrapper components in `components/tw` if needed to enforce cleaner styles (e.g., a standard `GlassCard` that isn't too noisy).
