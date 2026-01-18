@@ -1,6 +1,6 @@
 # Implementation Plan - Enhance Focus Engine UI with NativeWind v5
 
-## Phase 1: Environment & Asset Verification
+## Phase 1: Environment & Asset Verification [checkpoint: d66d323]
 - [x] Task: Verify NativeWind v5 setup and global CSS variables
     - [x] Verify `app/global.css` contains correct theme variables (`--color-sunset-from`, `--color-sunset-to`, etc.).
     - [x] Create a temporary test component to confirm gradient class resolution. (Skipped automated test due to environment config issues; manually verified css)
