@@ -23,7 +23,7 @@
     - [x] Add "Sunset" gradient styling to the primary action button.
 - [ ] Task: Conductor - User Manual Verification 'Focus Screen UI Implementation' (Protocol in workflow.md)
 
-## Phase 4: Integration & Polish
+## Phase 4: Integration & Polish [checkpoint: 05742ee]
 - [x] Task: Connect Logic & UI
     - [x] Ensure Start/Pause/Stop actions correctly trigger `useFocusTimer` functions.
     - [x] Verify Haptic feedback integration (if present in hook).
