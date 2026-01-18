@@ -26,7 +26,7 @@
     - [x] Clean up "Recent Sessions" list items.
 - [ ] Task: Conductor - User Manual Verification 'History Polish' (Protocol in workflow.md)
 
-## Phase 4: Final Review
+## Phase 4: Final Review [checkpoint: 3d05b57]
 - [x] Task: Global Consistency Check
     - [x] Walk through the entire app flow.
     - [x] Ensure all screens share the same "feel" (typography, spacing).
