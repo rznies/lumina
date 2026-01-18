@@ -24,10 +24,10 @@
 - [ ] Task: Conductor - User Manual Verification 'Focus Screen UI Implementation' (Protocol in workflow.md)
 
 ## Phase 4: Integration & Polish
-- [ ] Task: Connect Logic & UI
-    - [ ] Ensure Start/Pause/Stop actions correctly trigger `useFocusTimer` functions.
-    - [ ] Verify Haptic feedback integration (if present in hook).
-- [ ] Task: Final UI Polish
-    - [ ] Check safe area insets.
-    - [ ] Verify visual consistency with Dashboard (`index.tsx`).
+- [x] Task: Connect Logic & UI
+    - [x] Ensure Start/Pause/Stop actions correctly trigger `useFocusTimer` functions.
+    - [x] Verify Haptic feedback integration (if present in hook).
+- [x] Task: Final UI Polish
+    - [x] Check safe area insets.
+    - [x] Verify visual consistency with Dashboard (`index.tsx`).
 - [ ] Task: Conductor - User Manual Verification 'Integration & Polish' (Protocol in workflow.md)
