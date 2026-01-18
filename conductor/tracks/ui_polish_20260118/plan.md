@@ -12,11 +12,11 @@
 - [ ] Task: Conductor - User Manual Verification 'Design System & Onboarding' (Protocol in workflow.md)
 
 ## Phase 2: Dashboard Cleanup
-- [ ] Task: Refactor Dashboard (`app/(tabs)/index.tsx`)
-    - [ ] Simplify "Focus Score" card (reduce visual elements).
-    - [ ] Reduce border opacity on all cards.
-    - [ ] Polish "Peak Productivity" chart (simpler lines).
-    - [ ] Fix bottom action button spacing/layout.
+- [x] Task: Refactor Dashboard (`app/(tabs)/index.tsx`)
+    - [x] Simplify "Focus Score" card (reduce visual elements).
+    - [x] Reduce border opacity on all cards.
+    - [x] Polish "Peak Productivity" chart (simpler lines).
+    - [x] Fix bottom action button spacing/layout.
 - [ ] Task: Conductor - User Manual Verification 'Dashboard Cleanup' (Protocol in workflow.md)
 
 ## Phase 3: History & Log Polish
