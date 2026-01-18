@@ -11,7 +11,7 @@
     - [x] Improve "Continue" button placement.
 - [ ] Task: Conductor - User Manual Verification 'Design System & Onboarding' (Protocol in workflow.md)
 
-## Phase 2: Dashboard Cleanup
+## Phase 2: Dashboard Cleanup [checkpoint: b665e76]
 - [x] Task: Refactor Dashboard (`app/(tabs)/index.tsx`)
     - [x] Simplify "Focus Score" card (reduce visual elements).
     - [x] Reduce border opacity on all cards.
