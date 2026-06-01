@@ -9,3 +9,6 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 - [x] **Track: Global UI Polish & De-clutter**
   *Link: [./tracks/ui_polish_20260118/](./tracks/ui_polish_20260118/)*
+
+- [ ] **Track: App-Wide Data Integration & Consistency**
+  *Link: [./tracks/data_integration_20260118/](./tracks/data_integration_20260118/)*

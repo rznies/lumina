@@ -1,0 +1,14 @@
+diff --git a/node_modules/expo-notifications/build/index.js b/node_modules/expo-notifications/build/index.js
+index 45dd807..5cfb0b4 100644
+--- a/node_modules/expo-notifications/build/index.js
++++ b/node_modules/expo-notifications/build/index.js
+@@ -32,7 +32,8 @@ export { default as setNotificationCategoryAsync } from './setNotificationCatego
+ export { default as deleteNotificationCategoryAsync } from './deleteNotificationCategoryAsync';
+ export { default as getNextTriggerDateAsync } from './getNextTriggerDateAsync';
+ export { default as useLastNotificationResponse } from './useLastNotificationResponse';
+-export { setAutoServerRegistrationEnabledAsync } from './DevicePushTokenAutoRegistration.fx';
++// export { setAutoServerRegistrationEnabledAsync } from './DevicePushTokenAutoRegistration.fx';
++export const setAutoServerRegistrationEnabledAsync = async () => { }; // Stub for Expo Go
+ export { default as registerTaskAsync } from './registerTaskAsync';
+ export { default as unregisterTaskAsync } from './unregisterTaskAsync';
+ export * from './TokenEmitter';
